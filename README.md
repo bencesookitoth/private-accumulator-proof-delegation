@@ -2,12 +2,8 @@
 
 Cryptographic accumulators with privately delegatable proof updates in Rust. Supports RSA, class-group, and bilinear constructions.
 
-[![GitHub Actions](https://github.com/GlaszBoti/private-accumulator-proof-delegation/actions/workflows/rust.yml/badge.svg)](https://github.com/GlaszBoti/private-accumulator-proof-delegation/actions)
-[![Crates.io](https://img.shields.io/crates/v/private-accumulator-proof-delegation.svg)](https://crates.io/crates/private-accumulator-proof-delegation)
-[![Documentation](https://docs.rs/private-accumulator-proof-delegation/badge.svg)](https://docs.rs/private-accumulator-proof-delegation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE-MIT)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE-APACHE)
-[![IACR ePrint](https://img.shields.io/badge/IACR%20ePrint-2026%2F832-blue)](https://eprint.iacr.org/2026/832)
 
 ---
 
@@ -18,11 +14,19 @@ Cryptographic accumulators with privately delegatable proof updates in Rust. Sup
 
 ## Documentation
 
+Build and open the API documentation locally:
+
+```bash
+cargo doc --no-deps --open
+```
+
 ## Add `private-accumulator-proof-delegation` to your repository
+
+Use a path dependency that points to your local copy of this repository:
 
 ```toml
 [dependencies]
-private-accumulator-proof-delegation = "0.1.0"
+private-accumulator-proof-delegation = { path = "path/to/private-accumulator-proof-delegation" }
 ```
 
 ## Example
